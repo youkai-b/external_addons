@@ -15,3 +15,10 @@ android_app_import {
         "androidx.window.sidecar",
     ],
 }
+
+android_app_import {
+    name: "Miniature",
+    apk: "prebuilt/derpfest/apk/miniature.apk",
+    certificate: "platform",
+    product_specific: true,
+}
