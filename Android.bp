@@ -1,4 +1,17 @@
-soong_namespace {
-	imports: [
-	],
+//
+// Copyright (C) 2025 DerpFest AOSP
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app_import {
+    name: "Accord",
+    apk: "prebuilt/akanework/apk/accord.apk",
+    overrides: ["Eleven"],
+    certificate: "platform",
+    product_specific: true,
+    optional_uses_libs: [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
 }
